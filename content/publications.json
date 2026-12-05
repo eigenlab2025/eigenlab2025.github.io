@@ -4,7 +4,7 @@
     "type": "journal",
     "year": null,
     "title": "Two-Layer Smooth Approximation for Probabilistic Constrained Receding Horizon Optimization",
-    "authors": "Jizhe Wang, Lijia Fang, Yuntao Wang, Xun Shen",
+    "authors": "Lijia Fang, Jizhe Wang, Yuntao Wang, Xun Shen",
     "venue": "Journal of Control, Automation and Electrical Systems, Accepted.",
     "url": "",
     "doi": "",
@@ -12,7 +12,12 @@
     "student_authors": [
       "Jizhe Wang"
     ],
-    "student_first": true,
+    "student_first": false,
+    "note": {
+      "ja": "責任著者：Jizhe Wang",
+      "en": "Corresponding author: Jizhe Wang",
+      "zh": "通讯作者：Jizhe Wang"
+    },
     "sources": []
   },
   {
