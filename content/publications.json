@@ -34,6 +34,11 @@
       "Jizhe Wang"
     ],
     "student_first": true,
+    "note": {
+      "ja": "責任著者：Xun Shen",
+      "en": "Corresponding author: Xun Shen",
+      "zh": "通讯作者：Xun Shen"
+    },
     "sources": [
       "https://sites.google.com/view/xunshen/home"
     ]
