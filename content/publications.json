@@ -1,5 +1,21 @@
 [
   {
+    "id": "two-layer-smooth-approximation",
+    "type": "journal",
+    "year": null,
+    "title": "Two-Layer Smooth Approximation for Probabilistic Constrained Receding Horizon Optimization",
+    "authors": "Jizhe Wang, Lijia Fang, Yuntao Wang, Xun Shen",
+    "venue": "Accepted.",
+    "url": "",
+    "doi": "",
+    "status": "accepted",
+    "student_authors": [
+      "Jizhe Wang"
+    ],
+    "student_first": true,
+    "sources": []
+  },
+  {
     "id": "web32",
     "type": "journal",
     "year": null,
