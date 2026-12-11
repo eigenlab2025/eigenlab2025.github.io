@@ -1,5 +1,26 @@
 [
   {
+    "id": "transformer-constrained-ev-charging",
+    "type": "journal",
+    "year": null,
+    "title": "Power Setpoint Tracking for Large-Scale EV Charging: Transformer-Constrained Charging Policy Learning with Self-Tuning Constraint Prices",
+    "authors": "Daniyal Sajedi-Hosseini, Yoshihiko Fujisawa, Shubham Singh, Lei Zhou, Katsuki Fujisawa, Sébastien Gros, Mazaher Karimi, Xun Shen",
+    "venue": "IEEE Transactions on Transportation Electrification, Accepted.",
+    "url": "",
+    "doi": "",
+    "status": "accepted",
+    "student_authors": [
+      "Daniyal Sajedi-Hosseini"
+    ],
+    "student_first": true,
+    "note": {
+      "ja": "責任著者：Xun Shen",
+      "en": "Corresponding author: Xun Shen",
+      "zh": "通讯作者：Xun Shen"
+    },
+    "sources": []
+  },
+  {
     "id": "two-layer-smooth-approximation",
     "type": "journal",
     "year": null,
