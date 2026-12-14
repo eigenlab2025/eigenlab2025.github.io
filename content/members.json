@@ -121,7 +121,7 @@
   {
     "name": "小森悠太",
     "group": "undergrad",
-    "image": null,
+    "image": "komori.png",
     "topic": "undergrad_nov2026"
   },
   {
@@ -133,7 +133,7 @@
   {
     "name": "竹内惇人",
     "group": "undergrad",
-    "image": null,
+    "image": "takeuchi.jpg",
     "topic": "undergrad_nov2026"
   }
 ]
