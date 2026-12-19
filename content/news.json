@@ -1,5 +1,53 @@
 [
   {
+    "id": "medgym-iclr-2027",
+    "date": "2026-12-19",
+    "translations": {
+      "ja": {
+        "category": "論文採択",
+        "title": "MedGymがICLR 2027に採択",
+        "summary": "医療強化学習の統一ベンチマークMedGymに関する論文が、国際会議ICLR 2027に採択されました。",
+        "paragraphs": [
+          "本研究室が参加する共同研究の論文「MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning」が、International Conference on Learning Representations（ICLR 2027）に採択されました。",
+          "MedGymは、連続時間で変化する病状、患者ごとの違い、不規則な治療タイミングを扱い、治療方策の効果と経過全体の安全性を評価する医療強化学習ベンチマークです。共同研究者の皆様に感謝いたします。"
+        ]
+      },
+      "en": {
+        "category": "Paper acceptance",
+        "title": "MedGym accepted at ICLR 2027",
+        "summary": "Our collaborative paper on MedGym, a unified benchmark for medical treatment reinforcement learning, has been accepted at ICLR 2027.",
+        "paragraphs": [
+          "Our collaborative paper, “MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning,” has been accepted at the International Conference on Learning Representations (ICLR 2027).",
+          "MedGym supports the evaluation of treatment policies with continuous-time patient dynamics, individual differences and irregular intervention timing, considering both treatment effectiveness and trajectory-level safety. We thank all our collaborators for their contributions."
+        ]
+      },
+      "zh": {
+        "category": "论文录用",
+        "title": "MedGym获ICLR 2027录用",
+        "summary": "我们的合作研究论文MedGym——面向动态医疗治疗强化学习的统一基准——获ICLR 2027录用。",
+        "paragraphs": [
+          "本实验室参与的合作研究论文“MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning”获国际学习表征会议（ICLR 2027）录用。",
+          "MedGym是面向医疗强化学习的统一评测基准，考虑患者病情的连续时间变化、个体差异和不规则治疗时机，并评估治疗策略的效果与整个治疗过程的安全性。感谢各位合作者的共同努力！"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2606.01028",
+        "label": {
+          "ja": "論文プレプリント（arXiv）",
+          "en": "Paper preprint (arXiv)",
+          "zh": "论文预印本（arXiv）"
+        }
+      }
+    ],
+    "related": {
+      "page": "publications",
+      "section": "medgym",
+      "label_key": "publicationLink"
+    }
+  },
+  {
     "id": "apac-hpc-ai-2026",
     "date": "2026-11-16",
     "translations": {

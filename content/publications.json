@@ -1,5 +1,23 @@
 [
   {
+    "id": "medgym",
+    "type": "conference",
+    "year": 2027,
+    "title": "MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning",
+    "authors": "Yuepeng Wang, Ken Kawano, Yoshihiko Fujisawa, Yongqi Zhou, Akifumi Wachi, Mehrshad Sadria, Lei Zhou, Richard Weiss, Katsuki Fujisawa, Ying Chen, Xin Liu, Kyoung-Sook Kim, Xiao Hu, Sebastien Gros, Xun Shen",
+    "venue": "International Conference on Learning Representations (ICLR 2027), Accepted.",
+    "url": "https://arxiv.org/abs/2606.01028",
+    "doi": "",
+    "status": "accepted",
+    "student_authors": [
+      "Yuepeng Wang"
+    ],
+    "student_first": true,
+    "sources": [
+      "https://arxiv.org/abs/2606.01028"
+    ]
+  },
+  {
     "id": "transformer-constrained-ev-charging",
     "type": "journal",
     "year": null,
